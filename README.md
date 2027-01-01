@@ -7,12 +7,12 @@
   <img src="assets/day.png" width="280" align="right" alt="今日看板娘"/>
 </picture>
 
-### 🌸 今日看板娘 · 2026-12-31
+### 🌸 今日看板娘 · 2027-01-01
 
-**今日运势：中吉**
-yyds，今天也是被纸片人治愈的一天。
+**今日运势：大吉 🌟**
+今天的你，比昨天更 kawaii。
 
-画师：とりかるど
+画师：Reolism
 *每天 0 点由 GitHub Actions 自动更新 | 切换深色模式看看？*
 <!--ANIME-END-->
 
